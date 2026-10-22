@@ -4516,6 +4516,20 @@ var doors_outerranges02 = [
 'https://pub-0390a58f00074714b04bbebcd04ef6a3.r2.dev/doors-outerranges02/outerrange_s02e07_catrionamckenzie_theendofinnocence_2024_3.webm',
 'https://pub-0390a58f00074714b04bbebcd04ef6a3.r2.dev/doors-outerranges02/outerrange_s02e07_catrionamckenzie_theendofinnocence_2024_4.webm',
 ]
+var doors_pluribuss01 = [
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375787/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_1.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375767/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_10.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375768/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_11.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375772/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_12.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375776/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_13.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375794/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_2.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375802/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_3.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375805/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_4.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375815/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_5.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375820/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_6.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375825/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_7.webm',
+'https://res.cloudinary.com/dyqya7mid/video/upload/v1792375834/doors_pluribuss01/pluribus_s01e01_vincegilligan_weisus_2025_8.webm',
+]
 var doors_sanctuarys01 = [
 'https://pub-0390a58f00074714b04bbebcd04ef6a3.r2.dev/doors-sanctuarys01/sanctuary_s01e01_martinwood_sanctuaryforall_2008_1.webm',
 'https://pub-0390a58f00074714b04bbebcd04ef6a3.r2.dev/doors-sanctuarys01/sanctuary_s01e01_martinwood_sanctuaryforall_2008_2.webm',
